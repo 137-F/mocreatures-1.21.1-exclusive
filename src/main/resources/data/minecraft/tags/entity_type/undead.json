@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mocreatures:horsemob",
+    "mocreatures:silverskeleton",
+    "mocreatures:wraith",
+    "mocreatures:flamewraith",
+    "mocreatures:undeadscorpion"
+  ]
+}

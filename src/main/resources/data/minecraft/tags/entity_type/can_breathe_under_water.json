@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mocreatures:egg",
+    "mocreatures:dolphin",
+    "mocreatures:turtle",
+    "mocreatures:crocodile",
+    "mocreatures:kittybed",
+    "mocreatures:litterbox"
+  ]
+}

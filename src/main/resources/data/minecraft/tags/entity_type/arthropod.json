@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mocreatures:cavescorpion",
+    "mocreatures:dirtscorpion",
+    "mocreatures:firescorpion",
+    "mocreatures:frostscorpion",
+    "mocreatures:undeadscorpion",
+    "mocreatures:petscorpion"
+  ]
+}

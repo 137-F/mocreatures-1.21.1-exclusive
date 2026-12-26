@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mocreatures:ancientsilveringot"
+    }
+  ],
+  "result": {
+    "id": "mocreatures:ancientsilvernugget",
+    "count": 9
+  }
+}
